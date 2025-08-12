@@ -1,51 +1,55 @@
 package entity;
-
 public class Team {
+
 	private int id;
 	private String teamName;
 	private String captainName;
 	private String coachName;
-	private float nPR;
-	private boolean isQualified;
-
-//setter-getter
-	   public int getID() {
+	private float nRR;
+	private boolean Qualified;
+	
+	public void setId(int id) {
+		this.id = id;
+	}
+	public void setTeamName(String teamName) {
+		this.teamName = teamName;
+	}
+	public void setCaptainName(String captainName) {
+		this.captainName = captainName;
+	}
+	public void setCoachName(String coachName) {
+		this.coachName = coachName;
+	}
+	public void setnRR(float nRR) {
+		this.nRR = nRR;
+	}
+	public void setQualified(boolean isQualified) {
+		this.Qualified = isQualified;
+	}
+	
+	// getter
+	public int getId() {
 		return id;
 	}
-		public void setId(int id ) {
-			this.id=id;
+	public String getTeamName() {
+		return teamName;
 	}
-		public String getTeamName() {
-			return teamName;
+	
+	public String getCaptainName() {
+		return captainName;
 	}
-	    public void setTeamName(String teamName) {
-	    	this.teamName=teamName;
-	    }
-	    public String getCaptainName() {
-	    	return captainName;
-	    }
-	    public void setCaptainName(String CaptainName) {
-	    	this.captainName=captainName;
-	    }
-	    public String getCoachName() {
-	    	return coachName;
-	    }
-	     public void setCoachName(String CoachName) {
-	    	 this.coachName=coachName;
-	     }     	
-	     public float getnPR() {
-	    	 return nPR;
-	     }
-	     public void setnPR(float nPR) {
-	    	 this.nPR=nPR;
-	     }
-	     public boolean getisQualified() {
-	    	 
-	    	 return isQualified; 
-	     }
-	     public void setisQualified(boolean isQualified) {
-	    	 this.isQualified=isQualified;
-	     }
+	
+	public String getCoachName() {
+		return coachName;
+	}
+	
+	public float getnRR() {
+		return nRR;
+	}
+	
+	public boolean getQualified()
+	{
+		return Qualified;
+	}
 	
 }
-// add similar methods for remaining 9 teams
